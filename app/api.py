@@ -1,6 +1,6 @@
 from fastapi import FastAPI, Depends, Query
 from sqlalchemy.orm import Session
-from database import SessionLocal, Page
+from app.database import SessionLocal, Page
 from sentence_transformers import SentenceTransformer
 import numpy as np
 
