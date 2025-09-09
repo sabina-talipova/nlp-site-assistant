@@ -6,3 +6,11 @@ requests
 beautifulsoup4
 lxml
 sentence-transformers
+torch
+transformers
+faiss-cpu
+accelerate
+bitsandbytes
+tiktoken>=0.5.1
+blobfile
+protobuf>=4.21.0

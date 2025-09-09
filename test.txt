@@ -1,0 +1,30 @@
+# python3 -m app.tasks.model.train_model
+Script is running...
+No trained model found. Starting training...
+  0%|                                                                                                                                                      | 0/215 [00:00<?, ?it/s]/usr/local/lib/python3.10/dist-packages/torch/utils/data/dataloader.py:665: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+{'loss': 2.7545, 'grad_norm': nan, 'learning_rate': 4.790697674418605e-05, 'epoch': 0.05}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 4.5581395348837214e-05, 'epoch': 0.09}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 4.325581395348837e-05, 'epoch': 0.14}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 4.093023255813954e-05, 'epoch': 0.19}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 3.86046511627907e-05, 'epoch': 0.23}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 3.627906976744187e-05, 'epoch': 0.28}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 3.395348837209302e-05, 'epoch': 0.33}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 3.162790697674419e-05, 'epoch': 0.37}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 2.9302325581395352e-05, 'epoch': 0.42}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 2.6976744186046517e-05, 'epoch': 0.47}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 2.4651162790697675e-05, 'epoch': 0.51}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 2.2325581395348837e-05, 'epoch': 0.56}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 2e-05, 'epoch': 0.6}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 1.7674418604651163e-05, 'epoch': 0.65}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 1.5348837209302328e-05, 'epoch': 0.7}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 1.3023255813953488e-05, 'epoch': 0.74}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 1.0697674418604651e-05, 'epoch': 0.79}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 8.372093023255815e-06, 'epoch': 0.84}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 6.046511627906977e-06, 'epoch': 0.88}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 3.72093023255814e-06, 'epoch': 0.93}
+{'loss': 0.0, 'grad_norm': nan, 'learning_rate': 1.3953488372093023e-06, 'epoch': 0.98}
+{'train_runtime': 32192.5776, 'train_samples_per_second': 0.007, 'train_steps_per_second': 0.007, 'train_loss': 0.1281158358551735, 'epoch': 1.0}
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 215/215 [8:56:32<00:00, 149.73s/it]
+#
